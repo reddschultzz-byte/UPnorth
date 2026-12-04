@@ -17,12 +17,18 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Aerial view of a lake and wooded neighborhood in Northwest Wisconsin">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Up North Aerial | Drone Real Estate Media, Siren WI">
 <meta name="twitter:description" content="Aerial photos and cinematic video for Northwoods listings. From $150. 24-hour turnaround.">
 <meta name="twitter:image" content="https://upnorthaerial.com/img/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a1120'/%3E%3Cpath d='M16 5l3 8 8 3-8 3-3 8-3-8-8-3 8-3z' fill='%23e8b84b'/%3E%3C/svg%3E">
+<meta name="twitter:image:alt" content="Aerial view of a lake and wooded neighborhood in Northwest Wisconsin">
+<meta name="geo.region" content="US-WI">
+<meta name="geo.placename" content="Siren">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/hero-1000.webp" imagesrcset="img/hero-1000.webp 1000w, img/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
@@ -37,6 +43,8 @@
   "url": "https://upnorthaerial.com/",
   "image": "https://upnorthaerial.com/img/og.jpg",
   "description": "Drone photography and video for real estate in Siren, Burnett County and Northwest Wisconsin. Also builds websites for local businesses.",
+  "priceRange": "$150+",
+  "currenciesAccepted": "USD",
   "email": "reddschultzz@gmail.com",
   "telephone": "+17155660057",
   "address": { "@type": "PostalAddress", "addressLocality": "Siren", "addressRegion": "WI", "addressCountry": "US" },
@@ -86,9 +94,9 @@
 
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="top" id="top">
+<header class="top" id="top" tabindex="-1">
   <div class="wrap nav">
-    <a class="brand" href="#" aria-label="Up North Aerial home"><svg><use href="#i-star"/></svg>Up North <small>AERIAL</small></a>
+    <a class="brand" href="#top" aria-label="Up North Aerial home"><svg aria-hidden="true"><use href="#i-star"/></svg>Up North <small>AERIAL</small></a>
     <nav class="links" aria-label="Primary">
       <a href="#services">Services</a>
       <a href="#gallery">Gallery</a>
@@ -102,18 +110,19 @@
     </div>
   </div>
 </header>
-<div class="mnav" id="mnav" aria-hidden="true">
+<nav class="mnav" id="mnav" aria-label="Mobile" aria-hidden="true">
   <a href="#services">Services</a>
   <a href="#gallery">Gallery</a>
   <a href="#explore">360° View</a>
   <a href="#websites">Websites</a>
+  <a href="tel:+17155660057">(715) 566-0057</a>
   <a class="btn btn-gold" href="#contact">Get a quote</a>
-</div>
+</nav>
 
-<main id="main">
+<main id="main" tabindex="-1">
 <section class="hero">
   <picture>
-    <source media="(max-width:700px)" srcset="img/hero-1000.webp">
+    <source type="image/webp" media="(max-width:700px)" srcset="img/hero-1000.webp">
     <img class="bg" src="img/hero-2400.webp" srcset="img/hero-1000.webp 1000w, img/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="Aerial view of a lake, river and wooded neighborhood in Northwest Wisconsin under a big summer sky" fetchpriority="high" decoding="async">
   </picture>
   <div class="hero-in">
@@ -125,8 +134,8 @@
       <a class="btn btn-ghost" href="#gallery">See the gallery</a>
     </div>
     <div class="hero-meta">
-      <span><svg><use href="#i-pin"/></svg>Based in Siren, serving Burnett County &amp; the Northwoods</span>
-      <span><svg><use href="#i-shield"/></svg>FAA Part 107 certification in progress</span>
+      <span><svg aria-hidden="true"><use href="#i-pin"/></svg>Based in Siren, serving Burnett County &amp; the Northwoods</span>
+      <span><svg aria-hidden="true"><use href="#i-shield"/></svg>FAA Part 107 certification in progress</span>
     </div>
   </div>
 </section>
@@ -142,7 +151,7 @@
   </div>
 </div>
 
-<section class="light sec" id="services">
+<section class="light sec" id="services" tabindex="-1">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="kicker">What I offer</span>
@@ -151,38 +160,38 @@
     </div>
     <div class="cards">
       <article class="card rv">
-        <div class="ico"><svg><use href="#i-cam"/></svg></div>
+        <div class="ico"><svg aria-hidden="true"><use href="#i-cam"/></svg></div>
         <h3>Aerial Photo Package</h3>
         <p>A full set of high-resolution aerial stills: hero shot, property lines, yard and standout features. Edited and MLS-ready.</p>
         <div class="price">Listings from <big>$150</big></div>
       </article>
-      <article class="card rv" style="--d:80ms">
-        <div class="ico"><svg><use href="#i-film"/></svg></div>
+      <article class="card rv">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-film"/></svg></div>
         <h3>Cinematic Video Tour</h3>
         <p>Smooth reveal, orbit and fly-away footage set to music. The kind of video that gets shared and remembered.</p>
         <div class="price">Video from <big>$250</big></div>
       </article>
-      <article class="card rv" style="--d:160ms">
-        <div class="ico"><svg><use href="#i-sun"/></svg></div>
+      <article class="card rv">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-sun"/></svg></div>
         <h3>Twilight &amp; Lakefront</h3>
         <p>Golden-hour and dusk shoots that showcase waterfront, acreage and the setting. Perfect for premium listings.</p>
         <div class="price">Add-on or custom</div>
       </article>
       <article class="card rv">
-        <div class="ico"><svg><use href="#i-map"/></svg></div>
+        <div class="ico"><svg aria-hidden="true"><use href="#i-map"/></svg></div>
         <h3>Land &amp; Lot Overview</h3>
         <p>Top-down and wide-context shots that show the full parcel, boundaries and surroundings for land listings.</p>
         <div class="price">Included in packages</div>
       </article>
-      <article class="card rv" style="--d:80ms">
-        <div class="ico"><svg><use href="#i-bolt"/></svg></div>
+      <article class="card rv">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-bolt"/></svg></div>
         <h3>24hr Turnaround</h3>
         <p>Same-day or next-day delivery through a clean download link, so your listing never waits on the photos.</p>
         <div class="price">Standard on every job</div>
       </article>
-      <article class="card feat rv" style="--d:160ms">
+      <article class="card feat rv">
         <span class="pill">BEST VALUE</span>
-        <div class="ico"><svg><use href="#i-box"/></svg></div>
+        <div class="ico"><svg aria-hidden="true"><use href="#i-box"/></svg></div>
         <h3>Full Listing Bundle</h3>
         <p>Photos, video and twilight in one discounted package. The complete aerial marketing kit for a property.</p>
         <div class="price">Ask for bundle pricing</div>
@@ -192,20 +201,20 @@
   </div>
 </section>
 
-<section class="why sec" id="why">
+<section class="why sec" id="why" tabindex="-1">
   <div class="wrap why-grid">
     <div class="rv">
       <span class="kicker">Why aerial</span>
       <h2>Homes with aerial media get noticed</h2>
       <p class="sub">Buyers scroll fast. Aerial shots give a property scale, context and a wow factor that ground-level photos can't, especially for land, acreage and lakefront.</p>
       <ul class="ticks">
-        <li><svg><use href="#i-check"/></svg>Show the whole property, the lot lines and the setting in one frame</li>
-        <li><svg><use href="#i-check"/></svg>Make lakefront, acreage and outbuildings the star of the listing</li>
-        <li><svg><use href="#i-check"/></svg>Stand out in the MLS with video most listings don't have</li>
-        <li><svg><use href="#i-check"/></svg>Training and flying to FAA Part 107 standards, with certification in progress</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Show the whole property, the lot lines and the setting in one frame</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Make lakefront, acreage and outbuildings the star of the listing</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Stand out in the MLS with video most listings don't have</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Training and flying to FAA Part 107 standards, with certification in progress</li>
       </ul>
     </div>
-    <div class="steps rv" style="--d:100ms">
+    <div class="steps rv">
       <div class="step"><div><h3>Send the address and timeline</h3><p>Use the quote form, call or email. I'll reply with a quote and a shoot date, usually within a day.</p></div></div>
       <div class="step"><div><h3>I fly the shoot</h3><p>Photos, video and, if you want it, twilight, planned around the weather and the light.</p></div></div>
       <div class="step"><div><h3>Delivered in about 24 hours</h3><p>Edited, MLS-ready files arrive through a download link so your listing can go live.</p></div></div>
@@ -213,7 +222,7 @@
   </div>
 </section>
 
-<section class="gallery sec" id="gallery">
+<section class="gallery sec" id="gallery" tabindex="-1">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="kicker">Gallery</span>
@@ -223,30 +232,30 @@
     <div class="shots" id="shots">
       <button class="shot s1 rv" type="button" data-full="img/neighborhood-1800.webp" data-cap="Neighborhood &amp; lake context" aria-label="Open photo: Neighborhood and lake context">
         <img src="img/neighborhood-800.webp" srcset="img/neighborhood-800.webp 800w, img/neighborhood-1800.webp 1800w" sizes="(min-width:800px) 58vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Aerial view of a wooded neighborhood beside a lake with a river and bridge on the horizon">
-        <span class="cap">Neighborhood &amp; lake context</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+        <span class="cap">Neighborhood &amp; lake context</span><span class="zoom"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span>
       </button>
-      <button class="shot s2 rv" style="--d:80ms" type="button" data-full="img/lakefront-1800.webp" data-cap="Lakefront community vista" aria-label="Open photo: Lakefront community vista">
+      <button class="shot s2 rv" type="button" data-full="img/lakefront-1800.webp" data-cap="Lakefront community vista" aria-label="Open photo: Lakefront community vista">
         <img src="img/lakefront-800.webp" srcset="img/lakefront-800.webp 800w, img/lakefront-1800.webp 1800w" sizes="(min-width:800px) 42vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Wide aerial view over homes, golf fairways and a lake stretching toward a distant bridge">
-        <span class="cap">Lakefront community vista</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+        <span class="cap">Lakefront community vista</span><span class="zoom"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span>
       </button>
       <button class="shot s3 rv" type="button" data-full="img/acreage-1800.webp" data-cap="Acreage &amp; treeline" aria-label="Open photo: Acreage and treeline">
         <img src="img/acreage-800.webp" srcset="img/acreage-800.webp 800w, img/acreage-1800.webp 1800w" sizes="(min-width:800px) 42vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Aerial view over dense green forest looking toward a small town in the distance">
-        <span class="cap">Acreage &amp; treeline</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+        <span class="cap">Acreage &amp; treeline</span><span class="zoom"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span>
       </button>
-      <button class="shot s4 rv" style="--d:80ms" type="button" data-full="img/shoreline-1800.webp" data-cap="Big-water shoreline" aria-label="Open photo: Big-water shoreline">
+      <button class="shot s4 rv" type="button" data-full="img/shoreline-1800.webp" data-cap="Big-water shoreline" aria-label="Open photo: Big-water shoreline">
         <img src="img/shoreline-800.webp" srcset="img/shoreline-800.webp 800w, img/shoreline-1800.webp 1800w" sizes="(min-width:800px) 58vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Aerial view of a forested shoreline with a highway running beside a long sand beach and open water">
-        <span class="cap">Big-water shoreline</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+        <span class="cap">Big-water shoreline</span><span class="zoom"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span>
       </button>
       <button class="shot wide rv" type="button" data-full="img/openwater-1800.webp" data-cap="Open water panorama" aria-label="Open photo: Open water panorama">
-        <img src="img/openwater-1800.webp" width="1800" height="368" loading="lazy" decoding="async" alt="Ultra-wide aerial panorama of a huge blue lake wrapped by forested shoreline">
-        <span class="cap">Open water panorama</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+        <img src="img/openwater-1800.webp" srcset="img/openwater-800.webp 800w, img/openwater-1800.webp 2400w" sizes="(min-width:800px) 1120px, calc(100vw - 40px)" width="2400" height="491" loading="lazy" decoding="async" alt="Ultra-wide aerial panorama of a huge blue lake wrapped by forested shoreline">
+        <span class="cap">Open water panorama</span><span class="zoom"><svg aria-hidden="true"><use href="#i-zoom"/></svg></span>
       </button>
     </div>
     <p class="note">Shot on a DJI Mini. New listing work gets added here after every shoot.</p>
   </div>
 </section>
 
-<section class="sec" id="explore" style="padding-top:0;background:var(--ink2)">
+<section class="sec explore" id="explore" tabindex="-1">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="kicker">Interactive</span>
@@ -254,19 +263,19 @@
       <p>A full-sphere capture over lake country. Drag to look around the whole sky and shoreline. This is the kind of view I can build for your property.</p>
     </div>
     <div class="pano-wrap rv" id="panoWrap">
-      <img class="poster" src="img/panorama-1800.webp" width="1800" height="900" loading="lazy" decoding="async" alt="Flattened 360 degree aerial panorama of lake country with many lakes, forest and a golf course under blue sky">
-      <div id="pano" aria-label="Interactive 360 degree aerial panorama"></div>
+      <img class="poster" src="img/panorama-1800.webp" srcset="img/panorama-800.webp 800w, img/panorama-1800.webp 1800w" sizes="(min-width:1200px) 1120px, calc(100vw - 40px)" width="1800" height="900" loading="lazy" decoding="async" alt="Flattened 360 degree aerial panorama of lake country with many lakes, forest and a golf course under blue sky">
+      <div id="pano" tabindex="-1" aria-hidden="true" aria-label="Interactive 360 degree aerial panorama"></div>
       <button class="pano-cta" id="panoGo" type="button">
-        <span class="ring"><svg><use href="#i-360"/></svg></span>
-        <strong>Explore in 360°</strong>
+        <span class="ring"><svg aria-hidden="true"><use href="#i-360"/></svg></span>
+        <strong id="panoLabel" aria-live="polite">Explore in 360°</strong>
         <span class="s">Tap to start, then drag to look around</span>
       </button>
-      <div class="pano-hint">Drag to look around</div>
+      <div class="pano-hint">Drag or use arrow keys to look around</div>
     </div>
   </div>
 </section>
 
-<section class="light web sec" id="websites">
+<section class="light web sec" id="websites" tabindex="-1">
   <div class="wrap web-grid">
     <div class="rv">
       <span class="kicker">Also from Up North Aerial</span>
@@ -276,13 +285,13 @@
         <span>Resorts &amp; campgrounds</span><span>Outfitters &amp; marine</span><span>Restaurants</span><span>Contractors</span><span>Real estate offices</span>
       </div>
       <ul class="ticks">
-        <li><svg><use href="#i-check"/></svg>Looks sharp on phones, where most local searches happen</li>
-        <li><svg><use href="#i-check"/></svg>Clear "call" and "book" buttons so visitors become customers</li>
-        <li><svg><use href="#i-check"/></svg>Can feature drone photos of your property or location</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Looks sharp on phones, where most local searches happen</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Clear "call" and "book" buttons so visitors become customers</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Can feature drone photos of your property or location</li>
       </ul>
       <a class="btn btn-dark" href="#contact" data-topic="Website for my business">Ask about a website</a>
     </div>
-    <div class="rv" style="--d:100ms">
+    <div class="rv">
       <div class="browser" aria-hidden="true">
         <div class="bar"><i></i><i></i><i></i></div>
         <div class="scr"><img src="img/shoreline-800.webp" alt="" loading="lazy" width="800" height="600"><div class="mock"><b>Your business, up north.</b><i>Call now</i></div></div>
@@ -292,22 +301,22 @@
   </div>
 </section>
 
-<section class="contact sec" id="contact">
+<section class="contact sec" id="contact" tabindex="-1">
   <div class="wrap c-grid">
     <div class="rv">
       <span class="kicker">Get started</span>
       <h2>Let's get your listing in the air</h2>
       <p class="sub">Tell me the property address and your timeline and I'll get you a quote and a shoot date, usually within a day.</p>
       <div class="direct">
-        <a href="tel:+17155660057"><svg><use href="#i-phone"/></svg><span><small>CALL OR TEXT</small><b>(715) 566-0057</b></span></a>
-        <a href="mailto:reddschultzz@gmail.com"><svg><use href="#i-mail"/></svg><span><small>EMAIL</small><b>reddschultzz@gmail.com</b></span></a>
-        <div class="loc"><svg><use href="#i-pin"/></svg><span><small>BASED IN</small><b>Siren, WI · Burnett County &amp; the Northwoods</b></span></div>
+        <a href="tel:+17155660057"><svg aria-hidden="true"><use href="#i-phone"/></svg><span><small>CALL OR TEXT</small><b>(715) 566-0057</b></span></a>
+        <a href="mailto:reddschultzz@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><small>EMAIL</small><b>reddschultzz@gmail.com</b></span></a>
+        <div class="loc"><svg aria-hidden="true"><use href="#i-pin"/></svg><span><small>BASED IN</small><b>Siren, WI · Burnett County &amp; the Northwoods</b></span></div>
       </div>
     </div>
     <!-- Form posts via FormSubmit to the owner's email (as on the original site). -->
-    <form class="qform rv" style="--d:100ms" action="https://formsubmit.co/reddschultzz@gmail.com" method="POST">
+    <form class="qform rv" action="https://formsubmit.co/reddschultzz@gmail.com" method="POST" aria-describedby="quote-fine">
       <h3>Request a quote</h3>
-      <p class="fine">No obligation. Booking opens the day my FAA Part 107 certification clears.</p>
+      <p class="fine" id="quote-fine">No obligation. Booking opens the day my FAA Part 107 certification clears.</p>
       <input type="hidden" name="_subject" value="New quote request - Up North Aerial">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_template" value="table">
@@ -339,7 +348,7 @@
 
 <footer>
   <div class="wrap foot">
-    <a class="brand" href="#"><svg><use href="#i-star"/></svg>Up North <small>AERIAL</small></a>
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#i-star"/></svg>Up North <small>AERIAL</small></a>
     <nav aria-label="Footer"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#websites">Websites</a><a href="#contact">Get a quote</a><a href="tel:+17155660057">(715) 566-0057</a><a href="mailto:reddschultzz@gmail.com">Email</a></nav>
     <p class="legal">Siren, Wisconsin · Serving Burnett County &amp; the Northwoods · FAA Part 107 certification in progress · © <span id="yr">2026</span> Up North Aerial</p>
   </div>
@@ -347,17 +356,17 @@
 
 <!-- Sticky mobile bar -->
 <div class="mbar" id="mbar">
-  <a href="tel:+17155660057" aria-label="Call Up North Aerial"><svg><use href="#i-phone"/></svg>Call</a>
-  <a href="mailto:reddschultzz@gmail.com" aria-label="Email Up North Aerial"><svg><use href="#i-mail"/></svg>Email</a>
+  <a href="tel:+17155660057" aria-label="Call Up North Aerial"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a href="mailto:reddschultzz@gmail.com" aria-label="Email Up North Aerial"><svg aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
   <a class="q" href="#contact">Get a quote</a>
 </div>
 
 <!-- Lightbox -->
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
-  <button class="lb-x" id="lbx" type="button" aria-label="Close"><svg><use href="#i-x"/></svg></button>
-  <button class="lb-p" id="lbp" type="button" aria-label="Previous photo"><svg><use href="#i-l"/></svg></button>
-  <button class="lb-n" id="lbn" type="button" aria-label="Next photo"><svg><use href="#i-r"/></svg></button>
-  <figure><img id="lbimg" alt=""></figure>
+  <button class="lb-x" id="lbx" type="button" aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+  <button class="lb-p" id="lbp" type="button" aria-label="Previous photo"><svg aria-hidden="true"><use href="#i-l"/></svg></button>
+  <button class="lb-n" id="lbn" type="button" aria-label="Next photo"><svg aria-hidden="true"><use href="#i-r"/></svg></button>
+  <figure><img id="lbimg" alt="" width="1800" height="1350"></figure>
   <div class="lb-bar"><span id="lbcap"></span><span class="lb-count" id="lbcount"></span></div>
 </div>
 
