@@ -6,7 +6,7 @@
 <title>Up North Aerial | Drone Real Estate Photography in Siren, WI &amp; the Northwoods</title>
 <meta name="description" content="Drone real estate photos and video for agents and sellers in Siren, Burnett County and Northwest Wisconsin. Aerial photo packages from $150, cinematic video tours from $250, 24-hour turnaround. Also building websites for local businesses.">
 <meta name="author" content="Up North Aerial">
-<meta name="theme-color" content="#0a1120">
+<meta name="theme-color" content="#04070d">
 <link rel="canonical" href="https://upnorthaerial.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Up North Aerial">
@@ -22,9 +22,9 @@
 <meta name="twitter:title" content="Up North Aerial | Drone Real Estate Media, Siren WI">
 <meta name="twitter:description" content="Aerial photos and cinematic video for Northwoods listings. From $150. 24-hour turnaround.">
 <meta name="twitter:image" content="https://upnorthaerial.com/img/og.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a1120'/%3E%3Cpath d='M16 5l3 8 8 3-8 3-3 8-3-8-8-3 8-3z' fill='%23e8b84b'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2304070d'/%3E%3Cpath d='M16 5l3 8 8 3-8 3-3 8-3-8-8-3 8-3z' fill='%235ef2ff'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/orbitron.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/hero-1000.webp" imagesrcset="img/hero-1000.webp 1000w, img/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -116,6 +116,19 @@
     <source media="(max-width:700px)" srcset="img/hero-1000.webp">
     <img class="bg" src="img/hero-2400.webp" srcset="img/hero-1000.webp 1000w, img/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="Aerial view of a lake, river and wooded neighborhood in Northwest Wisconsin under a big summer sky" fetchpriority="high" decoding="async">
   </picture>
+  <div class="hud" aria-hidden="true">
+    <span class="br tl"></span>
+    <span class="br tr"></span>
+    <span class="br bl"></span>
+    <span class="br br"></span>
+    <svg class="reticle" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="50" cy="50" r="1.6" fill="currentColor"/>
+      <path d="M50 14v10M50 76v10M14 50h10M76 50h10" fill="none" stroke="currentColor" stroke-width="1"/>
+    </svg>
+    <div class="readout l"><b>CAM 01</b><span>WIDE · REC</span></div>
+    <div class="readout r"><b>GPS · SIREN</b><span>ALT · AGL</span></div>
+  </div>
   <div class="hero-in">
     <span class="eyebrow">Drone real estate media · Northwest Wisconsin</span>
     <h1>Listings that look as good as <em>the Northwoods.</em></h1>
@@ -246,7 +259,7 @@
   </div>
 </section>
 
-<section class="sec" id="explore" style="padding-top:0;background:var(--ink2)">
+<section class="sec explore" id="explore">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="kicker">Interactive</span>
@@ -256,6 +269,15 @@
     <div class="pano-wrap rv" id="panoWrap">
       <img class="poster" src="img/panorama-1800.webp" width="1800" height="900" loading="lazy" decoding="async" alt="Flattened 360 degree aerial panorama of lake country with many lakes, forest and a golf course under blue sky">
       <div id="pano" aria-label="Interactive 360 degree aerial panorama"></div>
+      <div class="vf" aria-hidden="true">
+        <span class="br tl"></span>
+        <span class="br tr"></span>
+        <span class="br bl"></span>
+        <span class="br br"></span>
+        <span class="sweep"></span>
+        <div class="vf-top"><span>AERIAL 360</span><span>FULL SPHERE</span></div>
+        <div class="vf-bot"><span>LAKE COUNTRY</span><span>DRAG TO LOOK</span></div>
+      </div>
       <button class="pano-cta" id="panoGo" type="button">
         <span class="ring"><svg><use href="#i-360"/></svg></span>
         <strong>Explore in 360°</strong>
