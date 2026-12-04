@@ -5,26 +5,66 @@
   $('#yr').textContent=new Date().getFullYear();
 
   // header + mobile bar
-  var header=$('#top'), mbar=$('#mbar');
+  var header=$('#top'), mbar=$('#mbar'), burger=$('#burger'), mnav=$('#mnav');
+  var sectionIds=['services','gallery','explore','websites','contact'];
+  function markCurrent(){
+    var y=window.scrollY+120, current=null;
+    sectionIds.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=y) current=id;
+    });
+    $$('.links a[href^="#"], .mnav a[href^="#"]').forEach(function(a){
+      if(a.getAttribute('href')==='#'+current) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
   function onScroll(){
     var y=window.scrollY;
-    header.classList.toggle('solid',y>40);
+    header.classList.toggle('solid',y>40 || mnav.classList.contains('open'));
     var hero=$('.hero').offsetHeight*0.6, contact=$('#contact').getBoundingClientRect();
     var inContact=contact.top<window.innerHeight*0.6 && contact.bottom>0;
     mbar.classList.toggle('show',y>hero && !inContact);
+    markCurrent();
   }
   window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
 
   // mobile menu
-  var burger=$('#burger'), mnav=$('#mnav');
   function menu(open){
-    mnav.classList.toggle('open',open); burger.setAttribute('aria-expanded',open);
-    mnav.setAttribute('aria-hidden',!open); burger.setAttribute('aria-label',open?'Close menu':'Open menu');
-    document.body.style.overflow=open?'hidden':''; header.classList.toggle('solid',open||window.scrollY>40);
+    mnav.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    mnav.setAttribute('aria-hidden',open?'false':'true');
+    burger.setAttribute('aria-label',open?'Close menu':'Open menu');
+    document.body.classList.toggle('nav-open',open);
+    document.body.style.overflow=open?'hidden':'';
+    header.classList.toggle('solid',open||window.scrollY>40);
+    if(open) setTimeout(function(){var first=$('a',mnav); if(mnav.classList.contains('open')&&first) first.focus({preventScroll:true})},30);
   }
-  burger.addEventListener('click',function(){menu(!mnav.classList.contains('open'))});
+  burger.addEventListener('click',function(){
+    var open=!mnav.classList.contains('open');
+    menu(open);
+    if(!open) burger.focus();
+  });
   $$('a',mnav).forEach(function(a){a.addEventListener('click',function(){menu(false)})});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mnav.classList.contains('open'))menu(false)});
+  window.addEventListener('resize',function(){
+    if(window.innerWidth>=900 && mnav.classList.contains('open')) menu(false);
+  });
+  document.addEventListener('keydown',function(e){
+    if(!mnav.classList.contains('open')) return;
+    if(e.key==='Escape'){menu(false);burger.focus();return}
+    if(e.key!=='Tab') return;
+    var items=[burger].concat($$('a',mnav));
+    var i=items.indexOf(document.activeElement);
+    if(e.shiftKey){if(i<=0){e.preventDefault();items[items.length-1].focus()}}
+    else if(i===-1||i===items.length-1){e.preventDefault();items[0].focus()}
+  });
+  document.addEventListener('click',function(e){
+    var a=e.target.closest && e.target.closest('a[href^="#"]');
+    if(!a) return;
+    var id=a.getAttribute('href').slice(1);
+    var t=id && document.getElementById(id);
+    if(!t) return;
+    window.setTimeout(function(){t.focus({preventScroll:true})},0);
+  });
 
   // scroll reveal
   var rv=$$('.rv');
@@ -94,7 +134,15 @@
         var v=pannellum.viewer('pano',{type:'equirectangular',panorama:'img/pano-4096.jpg',autoLoad:true,
           autoRotate:reduced?0:-2,autoRotateInactivityDelay:4000,showControls:true,mouseZoom:false,
           hfov:100,minHfov:60,maxHfov:120,pitch:-12,compass:false});
-        v.on('load',function(){wrap.classList.add('live')});
+        v.on('load',function(){
+          wrap.classList.add('live');
+          go.querySelector('strong').textContent='Explore in 360°';
+          go.setAttribute('aria-hidden','true');
+          var pano=$('#pano');
+          pano.removeAttribute('aria-hidden');
+          pano.setAttribute('role','region');
+          pano.focus({preventScroll:true});
+        });
         v.on('error',function(){started=false;go.querySelector('strong').textContent='Explore in 360°'});
       }catch(e){started=false;go.querySelector('strong').textContent='Explore in 360°'}
     });
