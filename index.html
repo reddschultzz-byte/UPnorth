@@ -2,592 +2,365 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Up North Aerial — Drone Real Estate Photography | Siren, NW Wisconsin</title>
-<meta name="description" content="Up North Aerial provides professional drone photography and video for real estate in Siren, Burnett County, and Northwest Wisconsin. Fast, MLS-ready listing media. FAA Part 107 trained.">
-<meta name="keywords" content="drone real estate photography, aerial photography Wisconsin, Siren WI drone, real estate video, Part 107 drone pilot, Northwoods aerial, lakefront listing photos">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Up North Aerial | Drone Real Estate Photography in Siren, WI &amp; the Northwoods</title>
+<meta name="description" content="Drone real estate photos and video for agents and sellers in Siren, Burnett County and Northwest Wisconsin. Aerial photo packages from $150, cinematic video tours from $250, 24-hour turnaround. Also building websites for local businesses.">
 <meta name="author" content="Up North Aerial">
+<meta name="theme-color" content="#0a1120">
 <link rel="canonical" href="https://upnorthaerial.com/">
-<!-- Social share preview -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Up North Aerial — Drone Real Estate Media">
-<meta property="og:description" content="Professional aerial photography & video that makes listings stand out. Serving Siren & Northwest Wisconsin.">
-<meta property="og:url" content="https://upnorthaerial.com/">
 <meta property="og:site_name" content="Up North Aerial">
-<meta property="og:image" content="https://upnorthaerial.com/IRNO2646.JPG">
+<meta property="og:title" content="Up North Aerial | Drone Real Estate Media, Siren WI">
+<meta property="og:description" content="Aerial photos and cinematic video that make Northwoods listings stand out. Photo packages from $150, video from $250, 24-hour turnaround.">
+<meta property="og:url" content="https://upnorthaerial.com/">
+<meta property="og:image" content="https://upnorthaerial.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aerial view of a lake and wooded neighborhood in Northwest Wisconsin">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Up North Aerial — Drone Real Estate Media">
-<meta name="twitter:description" content="Professional aerial photography & video for real estate. Northwest Wisconsin.">
-<meta name="twitter:image" content="https://upnorthaerial.com/IRNO2646.JPG">
-<!-- 360 pano viewer -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pannellum/2.5.6/pannellum.min.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pannellum/2.5.6/pannellum.min.js"></script>
-<!-- Favicon (inline gold star) -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1220'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23e8b84b'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
-<style>
-  :root{
-    --navy:#0b1220; --navy2:#111b30; --star:#e8b84b; --star2:#f2cf72;
-    --ice:#cfe0f5; --text:#e8eef7; --muted:#9fb0c8; --line:rgba(207,224,245,.14);
-    --aurora1:rgba(46,224,163,.5); --aurora2:rgba(94,158,255,.45); --aurora3:rgba(232,184,75,.3);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
-    background:var(--navy); color:var(--text); line-height:1.6; -webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-weight:700; line-height:1.15; letter-spacing:-.01em}
-  a{color:inherit; text-decoration:none}
-  .wrap{max-width:1120px; margin:0 auto; padding:0 24px}
-  .btn{display:inline-block; background:var(--star); color:#1a1204; font-weight:700;
-    padding:14px 26px; border-radius:10px; transition:transform .15s ease, box-shadow .15s ease;
-    box-shadow:0 6px 22px rgba(232,184,75,.28)}
-  .btn:hover{transform:translateY(-2px); box-shadow:0 10px 28px rgba(232,184,75,.4)}
-  .btn.ghost{background:transparent; color:var(--text); border:1px solid var(--line); box-shadow:none}
-  .btn.ghost:hover{border-color:var(--star)}
-
-  /* NAV */
-  header{position:sticky; top:0; z-index:50; backdrop-filter:blur(10px);
-    background:rgba(11,18,32,.78); border-bottom:1px solid var(--line)}
-  nav{display:flex; align-items:center; justify-content:space-between; padding:16px 24px; max-width:1120px; margin:0 auto}
-  .brand{display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.02em}
-  .brand .mark{color:var(--star); font-size:20px; display:inline-block; animation:markspin 14s linear infinite}
-  @keyframes markspin{0%,86%{transform:rotate(0)}93%{transform:rotate(180deg)}100%{transform:rotate(360deg)}}
-  .navlinks{display:flex; gap:28px; font-size:15px; color:var(--muted)}
-  .navlinks a{position:relative}
-  .navlinks a:after{content:""; position:absolute; left:0; bottom:-6px; width:0; height:2px; background:var(--star); transition:width .2s ease}
-  .navlinks a:hover{color:var(--text)}
-  .navlinks a:hover:after{width:100%}
-  .navlinks .cta{color:var(--star); font-weight:700}
-  .burger{display:none; background:none; border:1px solid var(--line); color:var(--text);
-    border-radius:8px; padding:6px 12px; font-size:18px; cursor:pointer; line-height:1}
-  .mnav{display:none; flex-direction:column; padding:6px 24px 16px; gap:2px;
-    background:rgba(11,18,32,.97); border-bottom:1px solid var(--line)}
-  .mnav a{padding:10px 0; color:var(--ice); border-bottom:1px dashed rgba(207,224,245,.08)}
-  .mnav.open{display:flex}
-  @media(max-width:720px){.navlinks{display:none}.burger{display:block}}
-
-  /* HERO */
-  .hero{position:relative; overflow:hidden; padding:120px 0 190px;
-    background:
-      radial-gradient(1100px 500px at 78% -10%, rgba(232,184,75,.14), transparent 60%),
-      linear-gradient(180deg,#0b1220 0%, #0e1830 60%, #0b1220 100%)}
-  .aurora{position:absolute; inset:-15% -10%; pointer-events:none; filter:blur(60px); opacity:.6; z-index:0}
-  .aurora i{position:absolute; border-radius:50%; mix-blend-mode:screen; animation:drift 16s ease-in-out infinite alternate}
-  .aurora i:nth-child(1){width:62vw; height:36vh; left:2%; top:4%; background:linear-gradient(100deg,var(--aurora1),transparent 70%); animation-duration:17s}
-  .aurora i:nth-child(2){width:52vw; height:32vh; right:-4%; top:-2%; background:linear-gradient(80deg,var(--aurora2),transparent 70%); animation-duration:22s; animation-delay:-7s}
-  .aurora i:nth-child(3){width:46vw; height:26vh; left:28%; top:16%; background:linear-gradient(120deg,var(--aurora3),transparent 70%); animation-duration:26s; animation-delay:-13s}
-  @keyframes drift{from{transform:translateY(-14px) skewX(-8deg) scaleY(1)}to{transform:translateY(26px) skewX(7deg) scaleY(1.18)}}
-  .stars{position:absolute; inset:0; pointer-events:none; z-index:0}
-  .stars span{position:absolute; background:#fff; border-radius:50%; animation:tw linear infinite alternate}
-  @keyframes tw{from{opacity:.12}to{opacity:.85}}
-  .meteor{position:absolute; top:13%; right:6%; width:140px; height:2px; z-index:0; border-radius:999px;
-    background:linear-gradient(270deg, rgba(255,255,255,.95), transparent); opacity:0;
-    animation:meteor 9.5s linear infinite; animation-delay:3.5s}
-  @keyframes meteor{
-    0%,72%{opacity:0; transform:rotate(206deg) translateX(0)}
-    74%{opacity:.95}
-    82%{opacity:0; transform:rotate(206deg) translateX(-440px)}
-    100%{opacity:0; transform:rotate(206deg) translateX(-440px)}}
-  #glow{position:absolute; width:340px; height:340px; border-radius:50%; pointer-events:none; z-index:0;
-    background:radial-gradient(circle, rgba(232,184,75,.13), transparent 62%); transform:translate(-50%,-50%); left:70%; top:30%}
-  /* hero background photo (360 pano, darkened to dusk) */
-  .hero-photo{position:absolute; inset:0; z-index:0; overflow:hidden}
-  .hero-photo img{width:100%; height:100%; object-fit:cover; object-position:center 62%; opacity:.55;
-    animation:kb 38s ease-in-out infinite alternate}
-  @keyframes kb{from{transform:scale(1)}to{transform:scale(1.09)}}
-  /* draggable 360 layer (desktop) */
-  #pano{position:absolute; inset:0; z-index:0; background:none}
-  #pano .pnlm-load-box,#pano .pnlm-about-msg{display:none!important}
-  .hero-shade{position:absolute; inset:0; z-index:1; pointer-events:none;
-    background:linear-gradient(180deg, rgba(11,18,32,.88) 0%, rgba(11,18,32,.45) 45%, rgba(11,18,32,.88) 100%)}
-  .drag-hint{position:absolute; right:26px; bottom:150px; z-index:3; pointer-events:none;
-    color:var(--ice); font-size:12px; letter-spacing:.08em; background:rgba(11,18,32,.55);
-    border:1px solid var(--line); padding:6px 12px; border-radius:999px; backdrop-filter:blur(4px)}
-  @media(max-width:820px){.drag-hint{display:none}}
-  .hero .wrap{pointer-events:none}
-  .hero .wrap a{pointer-events:auto}
-  .drone,.treeline,.meteor{pointer-events:none}
-  /* drone */
-  .drone{position:absolute; top:19%; left:-14%; width:98px; z-index:1; opacity:.95; animation:fly 36s linear infinite}
-  @keyframes fly{
-    0%{left:-14%; transform:translateY(0) rotate(2.5deg)}
-    50%{transform:translateY(30px) rotate(-2.5deg)}
-    100%{left:112%; transform:translateY(0) rotate(2.5deg)}}
-  .drone .prop{transform-box:fill-box; transform-origin:center; animation:propPulse .16s linear infinite alternate}
-  @keyframes propPulse{from{transform:scaleX(.7); opacity:.3}to{transform:scaleX(1); opacity:.8}}
-  .drone .led{animation:blink 1.1s steps(2,start) infinite}
-  @keyframes blink{to{opacity:.05}}
-  /* treeline */
-  .treeline{position:absolute; bottom:-1px; left:0; width:100%; height:130px; z-index:2; display:block}
-  .hero .wrap{position:relative; z-index:3; max-width:820px}
-  .eyebrow{color:var(--star2); font-weight:700; letter-spacing:.16em; text-transform:uppercase; font-size:13px}
-  .hero h1{font-size:clamp(38px,6vw,62px); margin:16px 0 18px}
-  .shine{background:linear-gradient(90deg,var(--star) 20%,#fff7dd 40%,var(--star) 60%);
-    background-size:200% auto; -webkit-background-clip:text; background-clip:text; color:transparent;
-    animation:sheen 4s linear infinite}
-  @keyframes sheen{to{background-position:-200% center}}
-  .hero p.lead{font-size:clamp(17px,2.2vw,20px); color:var(--muted); max-width:640px}
-  .hero .actions{display:flex; gap:14px; margin-top:34px; flex-wrap:wrap}
-  .loc{margin-top:26px; color:var(--ice); font-size:14px; letter-spacing:.03em}
-  .cue{position:absolute; bottom:16px; left:50%; transform:translateX(-50%); z-index:3;
-    color:var(--ice); font-size:24px; opacity:.75; animation:cue 1.7s ease-in-out infinite}
-  @keyframes cue{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
-
-  /* MARQUEE */
-  .marq{overflow:hidden; background:#0a101f; border-bottom:1px solid var(--line); padding:13px 0}
-  .marq .track{display:flex; gap:0; width:max-content; white-space:nowrap; animation:scroll 30s linear infinite;
-    color:var(--muted); letter-spacing:.2em; font-size:12px; font-weight:700}
-  .marq b{color:var(--star2); margin:0 22px; font-weight:700}
-  @keyframes scroll{to{transform:translateX(-50%)}}
-
-  /* SECTIONS */
-  section{padding:84px 0}
-  .kicker{color:var(--star2); font-weight:700; letter-spacing:.14em; text-transform:uppercase; font-size:12px}
-  .sec-head{max-width:640px; margin-bottom:44px}
-  .sec-head h2{font-size:clamp(28px,4vw,40px); margin:12px 0 12px}
-  .sec-head p{color:var(--muted)}
-  .grid{display:grid; gap:20px}
-  .g3{grid-template-columns:repeat(3,1fr)}
-  @media(max-width:900px){.g3{grid-template-columns:1fr 1fr}}
-  @media(max-width:560px){.g3{grid-template-columns:1fr}}
-  .card{position:relative; background:linear-gradient(180deg,var(--navy2),#0d1526); border:1px solid var(--line);
-    border-radius:16px; padding:26px; overflow:hidden;
-    transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease}
-  .card:hover{transform:translateY(-5px); border-color:rgba(232,184,75,.5); box-shadow:0 14px 34px rgba(0,0,0,.35)}
-  .card:after{content:""; position:absolute; top:0; left:-80%; width:50%; height:100%;
-    background:linear-gradient(100deg, transparent, rgba(232,184,75,.07), transparent);
-    transform:skewX(-18deg); transition:left .45s ease}
-  .card:hover:after{left:130%}
-  .card .ico{font-size:26px; margin-bottom:12px}
-  .card h3{font-size:19px; margin-bottom:8px}
-  .card p{color:var(--muted); font-size:15px}
-  .price{display:block; margin-top:14px; color:var(--star2); font-weight:700; font-size:14px}
-  .pill{position:absolute; top:14px; right:14px; font-size:10px; letter-spacing:.12em;
-    background:var(--star); color:#1a1204; font-weight:800; padding:4px 9px; border-radius:999px}
-  .card.featured{border-color:rgba(232,184,75,.45);
-    background:linear-gradient(180deg,#16223c,#0f1830)}
-
-  /* WHY */
-  .why{background:linear-gradient(180deg,#0b1220,#0d1730)}
-  .why-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:center}
-  @media(max-width:820px){.why-grid{grid-template-columns:1fr}}
-  .stat-row{display:flex; gap:16px; flex-wrap:wrap; margin-top:8px}
-  .stat{flex:1; min-width:150px; background:var(--navy2); border:1px solid var(--line);
-    border-radius:14px; padding:20px; transition:border-color .18s ease}
-  .stat:hover{border-color:rgba(232,184,75,.4)}
-  .stat b{display:block; font-size:30px; color:var(--star2); text-shadow:0 0 20px rgba(232,184,75,.35)}
-  .stat span{color:var(--muted); font-size:14px}
-  .why ul{list-style:none; margin-top:10px}
-  .why li{padding:10px 0 10px 30px; position:relative; color:var(--ice)}
-  .why li:before{content:"★"; color:var(--star); position:absolute; left:0; top:9px; font-size:14px}
-
-  /* GALLERY */
-  .shots{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
-  .shot{position:relative; aspect-ratio:4/3; border-radius:14px; border:1px solid var(--line); overflow:hidden;
-    background:linear-gradient(160deg,#16233d,#0d1526); cursor:zoom-in;
-    transition:transform .18s ease, border-color .18s ease}
-  .shot:hover{transform:scale(1.015); border-color:rgba(232,184,75,.45)}
-  .shot img{width:100%; height:100%; object-fit:cover; display:block; transition:transform .45s ease}
-  .shot:hover img{transform:scale(1.06)}
-  .shot .cap{position:absolute; left:0; right:0; bottom:0; z-index:2; padding:26px 14px 10px;
-    font-size:12px; letter-spacing:.05em; color:var(--ice); text-align:left;
-    background:linear-gradient(transparent, rgba(7,13,24,.88))}
-  .shot.w2{grid-column:span 2}
-  .shot.wide{grid-column:1/-1; aspect-ratio:21/7}
-  @media(max-width:700px){
-    .shots{grid-template-columns:1fr 1fr}
-    .shot.w2{grid-column:span 2}
-    .shot.wide{aspect-ratio:16/7}
-  }
-  .note{margin-top:16px; color:var(--muted); font-size:13px; text-align:center}
-
-  /* LIGHTBOX */
-  .lb{position:fixed; inset:0; z-index:100; background:rgba(5,8,15,.95); display:none;
-    align-items:center; justify-content:center; flex-direction:column; gap:14px}
-  .lb.open{display:flex}
-  .lb img{max-width:92vw; max-height:82vh; border-radius:10px; border:1px solid rgba(207,224,245,.2);
-    box-shadow:0 30px 80px rgba(0,0,0,.6)}
-  .lb .lb-cap{color:var(--ice); font-size:14px; letter-spacing:.04em}
-  .lb button{position:absolute; background:rgba(17,27,48,.8); border:1px solid var(--line); color:var(--text);
-    border-radius:10px; cursor:pointer; font-size:22px; line-height:1; padding:10px 14px; transition:border-color .15s ease}
-  .lb button:hover{border-color:var(--star)}
-  .lb .lb-x{top:18px; right:18px}
-  .lb .lb-p{left:14px; top:50%; transform:translateY(-50%)}
-  .lb .lb-n{right:14px; top:50%; transform:translateY(-50%)}
-
-  /* CONTACT */
-  .contact{background:linear-gradient(180deg,#0d1730,#0b1220); text-align:center}
-  .contact h2{font-size:clamp(28px,4vw,42px); margin-bottom:14px}
-  .contact > .wrap > p{color:var(--muted); max-width:560px; margin:0 auto 28px}
-  .qform{max-width:560px; margin:0 auto; text-align:left}
-  .qform .row{display:grid; grid-template-columns:1fr 1fr; gap:14px}
-  @media(max-width:560px){.qform .row{grid-template-columns:1fr}}
-  .field{margin-bottom:14px}
-  .field label{display:block; font-size:13px; color:var(--ice); margin-bottom:6px; letter-spacing:.02em}
-  .field input,.field textarea{width:100%; background:var(--navy2); border:1px solid var(--line);
-    border-radius:10px; padding:12px 14px; color:var(--text); font-size:15px; font-family:inherit;
-    transition:border-color .15s ease, box-shadow .15s ease}
-  .field input:focus,.field textarea:focus{outline:none; border-color:var(--star); box-shadow:0 0 0 3px rgba(232,184,75,.12)}
-  .field textarea{resize:vertical; min-height:110px}
-  .qform .btn{width:100%; border:none; cursor:pointer; font-size:16px; margin-top:4px}
-  .formnote{font-size:12px; color:var(--muted); text-align:center; margin-top:12px}
-
-  footer{border-top:1px solid var(--line); padding:32px 0; color:var(--muted); font-size:14px}
-  .foot{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:center}
-
-  /* SCROLL REVEAL */
-  .reveal{opacity:0; transform:translateY(26px); transition:opacity .7s ease, transform .7s ease}
-  .reveal.in{opacity:1; transform:none}
-
-  @media (prefers-reduced-motion: reduce){
-    *{animation:none!important; transition:none!important}
-    .drone,.meteor{display:none}
-    .reveal{opacity:1; transform:none}
-  }
-</style>
+<meta name="twitter:title" content="Up North Aerial | Drone Real Estate Media, Siren WI">
+<meta name="twitter:description" content="Aerial photos and cinematic video for Northwoods listings. From $150. 24-hour turnaround.">
+<meta name="twitter:image" content="https://upnorthaerial.com/img/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a1120'/%3E%3Cpath d='M16 5l3 8 8 3-8 3-3 8-3-8-8-3 8-3z' fill='%23e8b84b'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-1000.webp" imagesrcset="img/hero-1000.webp 1000w, img/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://upnorthaerial.com/#business",
+  "name": "Up North Aerial",
+  "url": "https://upnorthaerial.com/",
+  "image": "https://upnorthaerial.com/img/og.jpg",
+  "description": "Drone photography and video for real estate in Siren, Burnett County and Northwest Wisconsin. Also builds websites for local businesses.",
+  "email": "reddschultzz@gmail.com",
+  "telephone": "+17155660057",
+  "address": { "@type": "PostalAddress", "addressLocality": "Siren", "addressRegion": "WI", "addressCountry": "US" },
+  "areaServed": [
+    { "@type": "AdministrativeArea", "name": "Burnett County, Wisconsin" },
+    { "@type": "Place", "name": "Northwest Wisconsin" },
+    { "@type": "City", "name": "Siren, WI" }
+  ],
+  "knowsAbout": ["Drone real estate photography", "Aerial video", "Lakefront property photography", "Small business websites"],
+  "makesOffer": [
+    { "@type": "Offer", "name": "Aerial Photo Package", "priceCurrency": "USD",
+      "priceSpecification": { "@type": "PriceSpecification", "minPrice": 150, "priceCurrency": "USD" },
+      "itemOffered": { "@type": "Service", "name": "Aerial Photo Package", "description": "High-resolution, MLS-ready aerial stills of the property." } },
+    { "@type": "Offer", "name": "Cinematic Video Tour", "priceCurrency": "USD",
+      "priceSpecification": { "@type": "PriceSpecification", "minPrice": 250, "priceCurrency": "USD" },
+      "itemOffered": { "@type": "Service", "name": "Cinematic Video Tour", "description": "Reveal, orbit and fly-away drone video set to music." } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Twilight & Lakefront Shoots" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Land & Lot Overview" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Full Listing Bundle" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Websites for local businesses" } }
+  ]
+}
+</script>
 </head>
 <body>
-<header>
-  <nav>
-    <div class="brand"><span class="mark">✦</span> UP NORTH AERIAL</div>
-    <div class="navlinks">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z"/><circle cx="12" cy="13" r="3.6"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M6 18a6 6 0 0112 0M12 5v3M4.6 9.6l2 1.6M19.4 9.6l-2 1.6"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6.5v13L9 17l6 3 6-2.5v-13L15 7zM9 4v13M15 7v13"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L5 13.5h6L10 21l9-11.5h-6z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.8 2.8L16 9.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-360" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="9" ry="4"/><path d="M12 3c2.5 2 3.5 5 3.5 9s-1 7-3.5 9c-2.5-2-3.5-5-3.5-9s1-7 3.5-9z" opacity=".55"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="Up North Aerial home"><svg><use href="#i-star"/></svg>Up North <small>AERIAL</small></a>
+    <nav class="links" aria-label="Primary">
       <a href="#services">Services</a>
-      <a href="#why">Why Aerial</a>
       <a href="#gallery">Gallery</a>
-      <a href="#contact" class="cta">Get a Quote</a>
+      <a href="#explore">360° View</a>
+      <a href="#websites">Websites</a>
+    </nav>
+    <div class="nav-r">
+      <a class="nav-call" href="tel:+17155660057">(715) 566-0057</a>
+      <a class="btn btn-gold" href="#contact">Get a quote</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
     </div>
-    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
-  </nav>
-  <div class="mnav" id="mnav">
-    <a href="#services">Services</a>
-    <a href="#why">Why Aerial</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#contact" style="color:var(--star2)">Get a Quote</a>
   </div>
 </header>
+<div class="mnav" id="mnav" aria-hidden="true">
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#explore">360° View</a>
+  <a href="#websites">Websites</a>
+  <a class="btn btn-gold" href="#contact">Get a quote</a>
+</div>
 
+<main id="main">
 <section class="hero">
-  <div class="hero-photo" aria-hidden="true"><img src="BVPO0158.JPG" alt=""></div>
-  <div id="pano" aria-hidden="true"></div>
-  <div class="hero-shade" aria-hidden="true"></div>
-  <div class="aurora"><i></i><i></i><i></i></div>
-  <div class="stars" id="stars"></div>
-  <div class="meteor"></div>
-  <div id="glow"></div>
-
-  <!-- drone glides across the sky -->
-  <svg class="drone" viewBox="0 0 120 60" aria-hidden="true">
-    <line x1="30" y1="26" x2="52" y2="31" stroke="#31456e" stroke-width="3" stroke-linecap="round"/>
-    <line x1="90" y1="26" x2="68" y2="31" stroke="#31456e" stroke-width="3" stroke-linecap="round"/>
-    <rect x="26" y="22" width="8" height="6" rx="2" fill="#22335a"/>
-    <rect x="86" y="22" width="8" height="6" rx="2" fill="#22335a"/>
-    <ellipse class="prop" cx="30" cy="20" rx="17" ry="2.6" fill="rgba(207,224,245,.55)"/>
-    <ellipse class="prop" cx="90" cy="20" rx="17" ry="2.6" fill="rgba(207,224,245,.55)" style="animation-delay:.08s"/>
-    <rect x="46" y="28" width="28" height="11" rx="5.5" fill="#1c2a45" stroke="#31456e" stroke-width="1.5"/>
-    <circle cx="52" cy="33" r="2.6" fill="#0e1830" stroke="#31456e"/>
-    <line x1="52" y1="39" x2="49" y2="46" stroke="#31456e" stroke-width="2.5" stroke-linecap="round"/>
-    <line x1="68" y1="39" x2="71" y2="46" stroke="#31456e" stroke-width="2.5" stroke-linecap="round"/>
-    <circle class="led" cx="72" cy="31" r="2" fill="#ff5a5a"/>
-    <circle cx="60" cy="41" r="1.6" fill="var(--star)"/>
-  </svg>
-
-  <div class="wrap">
-    <p class="eyebrow">Drone Real Estate Media · Northwest Wisconsin</p>
-    <h1>Elevated imagery to help your listings <span class="shine">sell faster.</span></h1>
-    <p class="lead">Professional aerial photography and video that makes homes, land, and lakefront property look their absolute best — delivered fast so your listing goes live sooner.</p>
+  <picture>
+    <source media="(max-width:700px)" srcset="img/hero-1000.webp">
+    <img class="bg" src="img/hero-2400.webp" srcset="img/hero-1000.webp 1000w, img/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1800" alt="Aerial view of a lake, river and wooded neighborhood in Northwest Wisconsin under a big summer sky" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="hero-in">
+    <span class="eyebrow">Drone real estate media · Northwest Wisconsin</span>
+    <h1>Listings that look as good as <em>the Northwoods.</em></h1>
+    <p class="lead">Aerial photos and cinematic video for homes, land and lakefront property, delivered fast so your listing goes live sooner.</p>
     <div class="actions">
-      <a href="#contact" class="btn">Book a Shoot</a>
-      <a href="#gallery" class="btn ghost">See the Gallery</a>
+      <a class="btn btn-gold" href="#contact">Get a quote</a>
+      <a class="btn btn-ghost" href="#gallery">See the gallery</a>
     </div>
-    <p class="loc">📍 Based in Siren · Serving Burnett County &amp; the Northwoods · FAA Part 107 certification in progress</p>
+    <div class="hero-meta">
+      <span><svg><use href="#i-pin"/></svg>Based in Siren, serving Burnett County &amp; the Northwoods</span>
+      <span><svg><use href="#i-shield"/></svg>FAA Part 107 certification in progress</span>
+    </div>
   </div>
-
-  <span class="drag-hint">⟲ drag the sky — it's a live 360°</span>
-  <a class="cue" href="#services" aria-label="Scroll down">⌄</a>
-
-  <!-- pine treeline silhouette -->
-  <svg class="treeline" viewBox="0 0 1200 130" preserveAspectRatio="none" aria-hidden="true">
-    <path id="t2" fill="#0d1830"/>
-    <path id="t1" fill="#070d18"/>
-  </svg>
 </section>
 
-<div class="marq" aria-hidden="true">
-  <div class="track" id="track">
-    <span>AERIAL PHOTOS <b>✦</b> CINEMATIC VIDEO <b>✦</b> TWILIGHT SHOOTS <b>✦</b> LAKEFRONT &amp; ACREAGE <b>✦</b> LAND PARCELS <b>✦</b> 24HR DELIVERY <b>✦</b> </span>
+<div class="strip">
+  <div class="wrap">
+    <ul>
+      <li><b>$150</b><span>Aerial photo packages from</span></li>
+      <li><b>$250</b><span>Cinematic video tours from</span></li>
+      <li><b>24hr</b><span>Typical turnaround</span></li>
+      <li><b>4K</b><span>Cinematic video</span></li>
+    </ul>
   </div>
 </div>
 
-<section id="services">
+<section class="light sec" id="services">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="kicker">What We Offer</p>
+    <div class="sec-head rv">
+      <span class="kicker">What I offer</span>
       <h2>Media that helps agents sell faster</h2>
-      <p>Everything an agent needs to market a property from above — clean, professional, and ready for the MLS.</p>
+      <p>Everything a listing needs from above: clean, professional and ready for the MLS.</p>
     </div>
-    <div class="grid g3">
-      <div class="card reveal">
-        <div class="ico">📸</div>
+    <div class="cards">
+      <article class="card rv">
+        <div class="ico"><svg><use href="#i-cam"/></svg></div>
         <h3>Aerial Photo Package</h3>
-        <p>A full set of high-resolution aerial stills — hero shot, property lines, yard, and standout features. Edited and MLS-ready.</p>
-        <span class="price">Listings starting at $150</span>
-      </div>
-      <div class="card reveal">
-        <div class="ico">🎬</div>
+        <p>A full set of high-resolution aerial stills: hero shot, property lines, yard and standout features. Edited and MLS-ready.</p>
+        <div class="price">Listings from <big>$150</big></div>
+      </article>
+      <article class="card rv" style="--d:80ms">
+        <div class="ico"><svg><use href="#i-film"/></svg></div>
         <h3>Cinematic Video Tour</h3>
-        <p>Smooth reveal, orbit, and fly-away footage set to music. The kind of video that gets shared and remembered.</p>
-        <span class="price">Video from $250</span>
-      </div>
-      <div class="card reveal">
-        <div class="ico">🌅</div>
+        <p>Smooth reveal, orbit and fly-away footage set to music. The kind of video that gets shared and remembered.</p>
+        <div class="price">Video from <big>$250</big></div>
+      </article>
+      <article class="card rv" style="--d:160ms">
+        <div class="ico"><svg><use href="#i-sun"/></svg></div>
         <h3>Twilight &amp; Lakefront</h3>
-        <p>Golden-hour and dusk shoots that showcase waterfront, acreage, and the setting — perfect for premium listings.</p>
-        <span class="price">Add-on or custom</span>
-      </div>
-      <div class="card reveal">
-        <div class="ico">🗺️</div>
+        <p>Golden-hour and dusk shoots that showcase waterfront, acreage and the setting. Perfect for premium listings.</p>
+        <div class="price">Add-on or custom</div>
+      </article>
+      <article class="card rv">
+        <div class="ico"><svg><use href="#i-map"/></svg></div>
         <h3>Land &amp; Lot Overview</h3>
-        <p>Top-down and wide-context shots that show the full parcel, boundaries, and surroundings for land listings.</p>
-        <span class="price">Included in packages</span>
-      </div>
-      <div class="card reveal">
-        <div class="ico">⚡</div>
-        <h3>Fast Turnaround</h3>
-        <p>Same-day or next-day delivery via a clean download link, so your listing never waits on the photos.</p>
-        <span class="price">Standard on every job</span>
-      </div>
-      <div class="card featured reveal">
+        <p>Top-down and wide-context shots that show the full parcel, boundaries and surroundings for land listings.</p>
+        <div class="price">Included in packages</div>
+      </article>
+      <article class="card rv" style="--d:80ms">
+        <div class="ico"><svg><use href="#i-bolt"/></svg></div>
+        <h3>24hr Turnaround</h3>
+        <p>Same-day or next-day delivery through a clean download link, so your listing never waits on the photos.</p>
+        <div class="price">Standard on every job</div>
+      </article>
+      <article class="card feat rv" style="--d:160ms">
         <span class="pill">BEST VALUE</span>
-        <div class="ico">📦</div>
+        <div class="ico"><svg><use href="#i-box"/></svg></div>
         <h3>Full Listing Bundle</h3>
-        <p>Photos + video + twilight in one discounted package. The complete aerial marketing kit for a property.</p>
-        <span class="price">Ask for bundle pricing</span>
-      </div>
+        <p>Photos, video and twilight in one discounted package. The complete aerial marketing kit for a property.</p>
+        <div class="price">Ask for bundle pricing</div>
+      </article>
     </div>
+    <p class="cards-note rv">Bookings open the day my FAA Part 107 certification clears. Send a quote request now and I'll reach out with a date.</p>
   </div>
 </section>
 
-<section class="why" id="why">
+<section class="why sec" id="why">
   <div class="wrap why-grid">
-    <div class="reveal">
-      <p class="kicker">Why Aerial</p>
-      <h2 style="font-size:clamp(26px,4vw,38px);margin:12px 0 16px">Homes with aerial media get noticed</h2>
-      <p style="color:var(--muted);margin-bottom:6px">Buyers scroll fast. Aerial shots give a property scale, context, and a wow factor that ground-level photos can't — especially for land, acreage, and lakefront.</p>
-      <ul>
-        <li>Show the whole property, the lot lines, and the setting in one frame</li>
-        <li>Make lakefront, acreage, and outbuildings the star of the listing</li>
-        <li>Stand out in the MLS with video most listings don't have</li>
-        <li>Training and flying to FAA Part 107 standards — certification in progress</li>
+    <div class="rv">
+      <span class="kicker">Why aerial</span>
+      <h2>Homes with aerial media get noticed</h2>
+      <p class="sub">Buyers scroll fast. Aerial shots give a property scale, context and a wow factor that ground-level photos can't, especially for land, acreage and lakefront.</p>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>Show the whole property, the lot lines and the setting in one frame</li>
+        <li><svg><use href="#i-check"/></svg>Make lakefront, acreage and outbuildings the star of the listing</li>
+        <li><svg><use href="#i-check"/></svg>Stand out in the MLS with video most listings don't have</li>
+        <li><svg><use href="#i-check"/></svg>Training and flying to FAA Part 107 standards, with certification in progress</li>
       </ul>
     </div>
-    <div class="reveal">
-      <div class="stat-row">
-        <div class="stat"><b>24hr</b><span>Typical delivery</span></div>
-        <div class="stat"><b>4K</b><span>Cinematic video</span></div>
-      </div>
-      <div class="stat-row" style="margin-top:16px">
-        <div class="stat"><b>Part&nbsp;107</b><span>Certification in progress</span></div>
-        <div class="stat"><b>Local</b><span>Based right in Siren</span></div>
-      </div>
+    <div class="steps rv" style="--d:100ms">
+      <div class="step"><div><h3>Send the address and timeline</h3><p>Use the quote form, call or email. I'll reply with a quote and a shoot date, usually within a day.</p></div></div>
+      <div class="step"><div><h3>I fly the shoot</h3><p>Photos, video and, if you want it, twilight, planned around the weather and the light.</p></div></div>
+      <div class="step"><div><h3>Delivered in about 24 hours</h3><p>Edited, MLS-ready files arrive through a download link so your listing can go live.</p></div></div>
     </div>
   </div>
 </section>
 
-<section id="gallery">
+<section class="gallery sec" id="gallery">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="kicker">Gallery</p>
+    <div class="sec-head rv">
+      <span class="kicker">Gallery</span>
       <h2>A look from above</h2>
-      <p>Real shots from the drone — lakes, shoreline, acreage, and neighborhoods across the Northwoods. Click any photo to view it full size.</p>
+      <p>Real shots from my drone: lakes, shoreline, acreage and neighborhoods. Tap any photo to view it full size.</p>
     </div>
-    <div class="shots">
-      <div class="shot reveal" data-cap="Neighborhood &amp; lake context">
-        <img src="HBOL8884.JPG" alt="Aerial view of a wooded neighborhood beside a lake with a river and bridge on the horizon" loading="lazy">
-        <span class="cap">Neighborhood &amp; lake context</span>
-      </div>
-      <div class="shot reveal" data-cap="Lakefront community vista">
-        <img src="KIEN8961.JPG" alt="Wide aerial view over homes, golf fairways, and a weedy lake stretching toward a distant bridge" loading="lazy">
-        <span class="cap">Lakefront community vista</span>
-      </div>
-      <div class="shot reveal" data-cap="Acreage &amp; treeline">
-        <img src="KAKP8322.JPG" alt="Aerial view over dense green forest ridge looking toward a small town in the distance" loading="lazy">
-        <span class="cap">Acreage &amp; treeline</span>
-      </div>
-      <div class="shot w2 reveal" data-cap="Big-water shoreline">
-        <img src="IRNO2646.JPG" alt="Aerial view of a forested shoreline with a highway running beside a long sand beach and open water" loading="lazy">
-        <span class="cap">Big-water shoreline</span>
-      </div>
-      <div class="shot reveal" data-cap="360° lake country panorama">
-        <img src="BVPO0158.JPG" alt="Sweeping panoramic aerial of lake country with many lakes, forest, and a golf course under blue sky" loading="lazy">
-        <span class="cap">360° lake country panorama</span>
-      </div>
-      <div class="shot wide reveal" data-cap="Open water panorama">
-        <img src="BAGS3334.JPG" alt="Ultra-wide aerial panorama of a huge blue lake wrapped by forested shoreline" loading="lazy">
-        <span class="cap">Open water panorama</span>
-      </div>
+    <div class="shots" id="shots">
+      <button class="shot s1 rv" type="button" data-full="img/neighborhood-1800.webp" data-cap="Neighborhood &amp; lake context" aria-label="Open photo: Neighborhood and lake context">
+        <img src="img/neighborhood-800.webp" srcset="img/neighborhood-800.webp 800w, img/neighborhood-1800.webp 1800w" sizes="(min-width:800px) 58vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Aerial view of a wooded neighborhood beside a lake with a river and bridge on the horizon">
+        <span class="cap">Neighborhood &amp; lake context</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+      </button>
+      <button class="shot s2 rv" style="--d:80ms" type="button" data-full="img/lakefront-1800.webp" data-cap="Lakefront community vista" aria-label="Open photo: Lakefront community vista">
+        <img src="img/lakefront-800.webp" srcset="img/lakefront-800.webp 800w, img/lakefront-1800.webp 1800w" sizes="(min-width:800px) 42vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Wide aerial view over homes, golf fairways and a lake stretching toward a distant bridge">
+        <span class="cap">Lakefront community vista</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+      </button>
+      <button class="shot s3 rv" type="button" data-full="img/acreage-1800.webp" data-cap="Acreage &amp; treeline" aria-label="Open photo: Acreage and treeline">
+        <img src="img/acreage-800.webp" srcset="img/acreage-800.webp 800w, img/acreage-1800.webp 1800w" sizes="(min-width:800px) 42vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Aerial view over dense green forest looking toward a small town in the distance">
+        <span class="cap">Acreage &amp; treeline</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+      </button>
+      <button class="shot s4 rv" style="--d:80ms" type="button" data-full="img/shoreline-1800.webp" data-cap="Big-water shoreline" aria-label="Open photo: Big-water shoreline">
+        <img src="img/shoreline-800.webp" srcset="img/shoreline-800.webp 800w, img/shoreline-1800.webp 1800w" sizes="(min-width:800px) 58vw, 100vw" width="800" height="600" loading="lazy" decoding="async" alt="Aerial view of a forested shoreline with a highway running beside a long sand beach and open water">
+        <span class="cap">Big-water shoreline</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+      </button>
+      <button class="shot wide rv" type="button" data-full="img/openwater-1800.webp" data-cap="Open water panorama" aria-label="Open photo: Open water panorama">
+        <img src="img/openwater-1800.webp" width="1800" height="368" loading="lazy" decoding="async" alt="Ultra-wide aerial panorama of a huge blue lake wrapped by forested shoreline">
+        <span class="cap">Open water panorama</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+      </button>
     </div>
-    <p class="note">Shot on the DJI Mini. New listing work gets added here after every shoot.</p>
+    <p class="note">Shot on a DJI Mini. New listing work gets added here after every shoot.</p>
   </div>
 </section>
 
-<section class="contact" id="contact">
+<section class="sec" id="explore" style="padding-top:0;background:var(--ink2)">
   <div class="wrap">
-    <p class="kicker">Get Started</p>
-    <h2>Let's get your listing in the air</h2>
-    <p>Tell me the property address and your timeline, and I'll get you a quote and a shoot date — usually within a day.</p>
-    <!-- TODO: when the business email exists, swap it in below, then submit the form once and click FormSubmit's activation email -->
-    <form class="qform reveal" action="https://formsubmit.co/reddschultzz@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New quote request — Up North Aerial">
+    <div class="sec-head rv">
+      <span class="kicker">Interactive</span>
+      <h2>Step inside a 360° aerial</h2>
+      <p>A full-sphere capture over lake country. Drag to look around the whole sky and shoreline. This is the kind of view I can build for your property.</p>
+    </div>
+    <div class="pano-wrap rv" id="panoWrap">
+      <img class="poster" src="img/panorama-1800.webp" width="1800" height="900" loading="lazy" decoding="async" alt="Flattened 360 degree aerial panorama of lake country with many lakes, forest and a golf course under blue sky">
+      <div id="pano" aria-label="Interactive 360 degree aerial panorama"></div>
+      <button class="pano-cta" id="panoGo" type="button">
+        <span class="ring"><svg><use href="#i-360"/></svg></span>
+        <strong>Explore in 360°</strong>
+        <span class="s">Tap to start, then drag to look around</span>
+      </button>
+      <div class="pano-hint">Drag to look around</div>
+    </div>
+  </div>
+</section>
+
+<section class="light web sec" id="websites">
+  <div class="wrap web-grid">
+    <div class="rv">
+      <span class="kicker">Also from Up North Aerial</span>
+      <h2>Websites for local businesses</h2>
+      <p class="sub">I also build clean, fast, mobile-friendly websites for Northwoods businesses that want a better first impression online.</p>
+      <div class="who" aria-label="Businesses I build for">
+        <span>Resorts &amp; campgrounds</span><span>Outfitters &amp; marine</span><span>Restaurants</span><span>Contractors</span><span>Real estate offices</span>
+      </div>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>Looks sharp on phones, where most local searches happen</li>
+        <li><svg><use href="#i-check"/></svg>Clear "call" and "book" buttons so visitors become customers</li>
+        <li><svg><use href="#i-check"/></svg>Can feature drone photos of your property or location</li>
+      </ul>
+      <a class="btn btn-dark" href="#contact" data-topic="Website for my business">Ask about a website</a>
+    </div>
+    <div class="rv" style="--d:100ms">
+      <div class="browser" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i></div>
+        <div class="scr"><img src="img/shoreline-800.webp" alt="" loading="lazy" width="800" height="600"><div class="mock"><b>Your business, up north.</b><i>Call now</i></div></div>
+      </div>
+      <p class="mock-note">Illustration of a typical page layout, not a client site.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact sec" id="contact">
+  <div class="wrap c-grid">
+    <div class="rv">
+      <span class="kicker">Get started</span>
+      <h2>Let's get your listing in the air</h2>
+      <p class="sub">Tell me the property address and your timeline and I'll get you a quote and a shoot date, usually within a day.</p>
+      <div class="direct">
+        <a href="tel:+17155660057"><svg><use href="#i-phone"/></svg><span><small>CALL OR TEXT</small><b>(715) 566-0057</b></span></a>
+        <a href="mailto:reddschultzz@gmail.com"><svg><use href="#i-mail"/></svg><span><small>EMAIL</small><b>reddschultzz@gmail.com</b></span></a>
+        <div class="loc"><svg><use href="#i-pin"/></svg><span><small>BASED IN</small><b>Siren, WI · Burnett County &amp; the Northwoods</b></span></div>
+      </div>
+    </div>
+    <!-- Form posts via FormSubmit to the owner's email (as on the original site). -->
+    <form class="qform rv" style="--d:100ms" action="https://formsubmit.co/reddschultzz@gmail.com" method="POST">
+      <h3>Request a quote</h3>
+      <p class="fine">No obligation. Booking opens the day my FAA Part 107 certification clears.</p>
+      <input type="hidden" name="_subject" value="New quote request - Up North Aerial">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_template" value="table">
-      <input type="text" name="_honey" style="display:none">
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="row">
-        <div class="field">
-          <label for="name">Your name</label>
-          <input id="name" type="text" name="Name" required placeholder="Jane Agent">
-        </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" type="email" name="Email" required placeholder="you@email.com">
-        </div>
+        <div class="field"><label for="name">Your name</label><input id="name" type="text" name="Name" required autocomplete="name" placeholder="Jane Agent"></div>
+        <div class="field"><label for="email">Email</label><input id="email" type="email" name="Email" required autocomplete="email" placeholder="you@email.com"></div>
       </div>
       <div class="row">
-        <div class="field">
-          <label for="phone">Phone</label>
-          <input id="phone" type="tel" name="Phone" placeholder="(715) 000-0000">
-        </div>
-        <div class="field">
-          <label for="address">Property address</label>
-          <input id="address" type="text" name="Property Address" placeholder="123 Lake Rd, Siren WI">
-        </div>
+        <div class="field"><label for="phone">Phone (optional)</label><input id="phone" type="tel" name="Phone" autocomplete="tel" placeholder="(715) 555-0123"></div>
+        <div class="field"><label for="topic">I'm interested in</label>
+          <select id="topic" name="Interested In">
+            <option>Aerial Photo Package</option>
+            <option>Cinematic Video Tour</option>
+            <option>Full Listing Bundle</option>
+            <option>Twilight &amp; Lakefront</option>
+            <option>Land &amp; Lot Overview</option>
+            <option>Website for my business</option>
+          </select></div>
       </div>
-      <div class="field">
-        <label for="message">What do you need? (photos, video, timeline)</label>
-        <textarea id="message" name="Details" placeholder="New lakefront listing, need aerial photos + a short video. Hoping to shoot this week."></textarea>
-      </div>
-      <button type="submit" class="btn">Request My Quote →</button>
-      <p class="formnote">Or email <a href="mailto:reddschultzz@gmail.com" style="color:var(--star2)">reddschultzz@gmail.com</a> · Booking opens the day certification clears</p>
+      <div class="field"><label for="address">Property address</label><input id="address" type="text" name="Property Address" autocomplete="street-address" placeholder="123 Lake Rd, Siren WI"></div>
+      <div class="field"><label for="message">Details and timeline</label><textarea id="message" name="Details" placeholder="New lakefront listing, need aerial photos and a short video. Hoping to shoot this week."></textarea></div>
+      <button type="submit" class="btn btn-gold">Request my quote</button>
+      <p class="formnote">Prefer email? <a href="mailto:reddschultzz@gmail.com">reddschultzz@gmail.com</a></p>
     </form>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="wrap foot">
-    <div><span class="brand"><span class="mark">✦</span> UP NORTH AERIAL</span></div>
-    <div>Siren, Wisconsin · Serving the Northwoods · © <span id="yr">2026</span> Up North Aerial</div>
+    <a class="brand" href="#"><svg><use href="#i-star"/></svg>Up North <small>AERIAL</small></a>
+    <nav aria-label="Footer"><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#websites">Websites</a><a href="#contact">Get a quote</a><a href="tel:+17155660057">(715) 566-0057</a><a href="mailto:reddschultzz@gmail.com">Email</a></nav>
+    <p class="legal">Siren, Wisconsin · Serving Burnett County &amp; the Northwoods · FAA Part 107 certification in progress · © <span id="yr">2026</span> Up North Aerial</p>
   </div>
 </footer>
 
-<!-- LIGHTBOX -->
-<div class="lb" id="lb" role="dialog" aria-label="Photo viewer">
-  <button class="lb-x" id="lbx" aria-label="Close">✕</button>
-  <button class="lb-p" id="lbp" aria-label="Previous">‹</button>
-  <img id="lbimg" src="" alt="">
-  <button class="lb-n" id="lbn" aria-label="Next">›</button>
-  <div class="lb-cap" id="lbcap"></div>
+<!-- Sticky mobile bar -->
+<div class="mbar" id="mbar">
+  <a href="tel:+17155660057" aria-label="Call Up North Aerial"><svg><use href="#i-phone"/></svg>Call</a>
+  <a href="mailto:reddschultzz@gmail.com" aria-label="Email Up North Aerial"><svg><use href="#i-mail"/></svg>Email</a>
+  <a class="q" href="#contact">Get a quote</a>
 </div>
 
-<script>
-  // twinkling stars
-  const box = document.getElementById('stars');
-  let html = '';
-  for(let i=0;i<80;i++){
-    const x=Math.random()*100, y=Math.random()*100, s=Math.random()*2+1;
-    const d=(Math.random()*3+1.5).toFixed(2), dl=(Math.random()*3).toFixed(2);
-    html += `<span style="left:${x}%;top:${y}%;width:${s}px;height:${s}px;animation-duration:${d}s;animation-delay:${dl}s"></span>`;
-  }
-  box.innerHTML = html;
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <button class="lb-x" id="lbx" type="button" aria-label="Close"><svg><use href="#i-x"/></svg></button>
+  <button class="lb-p" id="lbp" type="button" aria-label="Previous photo"><svg><use href="#i-l"/></svg></button>
+  <button class="lb-n" id="lbn" type="button" aria-label="Next photo"><svg><use href="#i-r"/></svg></button>
+  <figure><img id="lbimg" alt=""></figure>
+  <div class="lb-bar"><span id="lbcap"></span><span class="lb-count" id="lbcount"></span></div>
+</div>
 
-  // pine treeline (two layers for depth)
-  function treeline(id, step, amp, base, seed){
-    const w=1200, h=130; let d=`M0 ${h} L0 ${base}`; let x=0, i=0;
-    while(x < w){
-      const peak = base - amp*(0.5 + 0.5*Math.abs(Math.sin(i*2.7 + seed)));
-      const half = step*(0.55 + 0.35*Math.abs(Math.sin(i*1.9 + seed)));
-      d += ` L${(x+half).toFixed(1)} ${peak.toFixed(1)} L${(x+half*2).toFixed(1)} ${base}`;
-      x += half*2; i++;
-    }
-    d += ` L${w} ${h} Z`;
-    document.getElementById(id).setAttribute('d', d);
-  }
-  treeline('t2', 62, 54, 112, 1.3);  // back layer
-  treeline('t1', 44, 76, 122, 0);    // front layer
-
-  // seamless marquee (duplicate the strip)
-  const track = document.getElementById('track');
-  track.innerHTML += track.innerHTML;
-
-  // scroll reveal with stagger
-  const obs = new IntersectionObserver(entries=>{
-    entries.forEach(e=>{
-      if(e.isIntersecting){
-        const sibs=[...e.target.parentElement.children].filter(c=>c.classList.contains('reveal'));
-        e.target.style.transitionDelay = (sibs.indexOf(e.target)%6)*80 + 'ms';
-        e.target.classList.add('in');
-        obs.unobserve(e.target);
-      }
-    });
-  },{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
-
-  // hero mouse glow
-  const hero=document.querySelector('.hero'), glow=document.getElementById('glow');
-  hero.addEventListener('mousemove',e=>{
-    const r=hero.getBoundingClientRect();
-    glow.style.left=(e.clientX-r.left)+'px';
-    glow.style.top=(e.clientY-r.top)+'px';
-  });
-
-  // mobile menu
-  const burger=document.getElementById('burger'), mnav=document.getElementById('mnav');
-  burger.addEventListener('click',()=>{
-    const open=mnav.classList.toggle('open');
-    burger.setAttribute('aria-expanded', open);
-    burger.textContent = open ? '✕' : '☰';
-  });
-  mnav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
-    mnav.classList.remove('open'); burger.textContent='☰';
-  }));
-
-  // lightbox
-  const shots=[...document.querySelectorAll('.shot')];
-  const lb=document.getElementById('lb'), lbimg=document.getElementById('lbimg'), lbcap=document.getElementById('lbcap');
-  let cur=0;
-  function show(i){
-    cur=(i+shots.length)%shots.length;
-    const img=shots[cur].querySelector('img');
-    lbimg.src=img.src; lbimg.alt=img.alt;
-    lbcap.textContent=shots[cur].dataset.cap.replace('&amp;','&');
-    lb.classList.add('open');
-  }
-  shots.forEach((s,i)=>s.addEventListener('click',()=>show(i)));
-  document.getElementById('lbx').addEventListener('click',()=>lb.classList.remove('open'));
-  document.getElementById('lbp').addEventListener('click',e=>{e.stopPropagation(); show(cur-1)});
-  document.getElementById('lbn').addEventListener('click',e=>{e.stopPropagation(); show(cur+1)});
-  lb.addEventListener('click',e=>{ if(e.target===lb) lb.classList.remove('open') });
-  document.addEventListener('keydown',e=>{
-    if(!lb.classList.contains('open')) return;
-    if(e.key==='Escape') lb.classList.remove('open');
-    if(e.key==='ArrowLeft') show(cur-1);
-    if(e.key==='ArrowRight') show(cur+1);
-  });
-
-  // draggable 360 hero (desktop only — phones keep the static photo so page scrolling stays normal)
-  try{
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if(window.pannellum && window.innerWidth > 820 && window.matchMedia('(pointer: fine)').matches){
-      const v = pannellum.viewer('pano', {
-        type:'equirectangular', panorama:'BVPO0158.JPG', autoLoad:true,
-        autoRotate: reduced ? 0 : -1.5, autoRotateInactivityDelay:3000,
-        showControls:false, mouseZoom:false, doubleClickZoom:false, keyboardZoom:false,
-        hfov:95, minHfov:70, maxHfov:110, compass:false});
-      v.on('error', ()=>{ document.getElementById('pano').style.display='none'; });
-    } else {
-      document.querySelector('.drag-hint').style.display='none';
-    }
-  }catch(e){ document.getElementById('pano').style.display='none'; }
-
-  // auto year
-  document.getElementById('yr').textContent = new Date().getFullYear();
-</script>
+<script src="app.js" defer></script>
 </body>
 </html>
