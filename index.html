@@ -73,6 +73,8 @@
     <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v10l-8 4-8-4V7zM4 7l8 4 8-4M12 11v10"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.8 2.8L16 9.5"/></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+    <symbol id="i-drone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9V8M9.9 12H8M12 14.1V16M14.1 12H16"/><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M8 8l2.2 2.2M16 8l-2.2 2.2M8 16l2.2-2.2M16 16l-2.2-2.2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 19h14"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></symbol>
@@ -118,7 +120,7 @@
   </picture>
   <div class="hero-in">
     <span class="eyebrow">Drone real estate media · Northwest Wisconsin</span>
-    <h1>Listings that look as good as <em>the Northwoods.</em></h1>
+    <h1>Elevated imagery to help your listings <em>sell faster.</em></h1>
     <p class="lead">Aerial photos and cinematic video for homes, land and lakefront property, delivered fast so your listing goes live sooner.</p>
     <div class="actions">
       <a class="btn btn-gold" href="#contact">Get a quote</a>
@@ -205,11 +207,29 @@
         <li><svg><use href="#i-check"/></svg>FAA Part 107 Certified Remote Pilot</li>
       </ul>
     </div>
-    <div class="steps rv" style="--d:100ms">
-      <div class="step"><div><h3>Send the address and timeline</h3><p>Use the quote form, call or email. I'll reply with a quote and a shoot date, usually within a day.</p></div></div>
-      <div class="step"><div><h3>I fly the shoot</h3><p>Photos, video and, if you want it, twilight, planned around the weather and the light.</p></div></div>
-      <div class="step"><div><h3>Delivered in about 24 hours</h3><p>Edited, MLS-ready files arrive through a download link so your listing can go live.</p></div></div>
-    </div>
+    <ol class="timeline rv" style="--d:100ms" aria-label="How a shoot works">
+      <li class="tl-step">
+        <div class="tl-icon" aria-hidden="true"><svg><use href="#i-phone"/></svg></div>
+        <div class="tl-body">
+          <h3>Tell me about the property</h3>
+          <p>Send the address and when you need it. I'll get back to you with a price and a date within a day.</p>
+        </div>
+      </li>
+      <li class="tl-step">
+        <div class="tl-icon" aria-hidden="true"><svg><use href="#i-drone"/></svg></div>
+        <div class="tl-body">
+          <h3>I handle the flight</h3>
+          <p>I plan around weather and light, then capture photos, video, and twilight if you want it.</p>
+        </div>
+      </li>
+      <li class="tl-step">
+        <div class="tl-icon" aria-hidden="true"><svg><use href="#i-download"/></svg></div>
+        <div class="tl-body">
+          <h3>Files in your inbox</h3>
+          <p>Edited, MLS-ready photos and video in about 24 hours, ready to post.</p>
+        </div>
+      </li>
+    </ol>
   </div>
 </section>
 
