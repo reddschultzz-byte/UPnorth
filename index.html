@@ -75,6 +75,9 @@
     <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
     <symbol id="i-drone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.1"/><path d="M12 9.9V8M9.9 12H8M12 14.1V16M14.1 12H16"/><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M8 8l2.2 2.2M16 8l-2.2 2.2M8 16l2.2-2.2M16 16l-2.2-2.2"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 19h14"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14a2.5 2.5 0 012.5 2.5v7A2.5 2.5 0 0119 17h-6.5L8 21v-4H5a2.5 2.5 0 01-2.5-2.5v-7A2.5 2.5 0 015 5z"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M3 9h18M10 9v8M8 21h8"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 3.2 4.5 7.2 4.5 11l-4.5 1.8L7.5 14C7.5 10.2 9 6.2 12 3z"/><path d="M9.2 14.4L7 20l4.3-1.6M14.8 14.4L17 20l-4.3-1.6"/><circle cx="12" cy="9.2" r="1.35"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5L15.5 10"/></symbol>
@@ -299,7 +302,8 @@
 </section>
 
 <section class="light web sec" id="websites">
-  <div class="wrap web-grid">
+  <div class="wrap">
+    <div class="web-grid">
     <div class="rv">
       <span class="kicker">Also from Up North Aerial</span>
       <h2>Websites for local businesses</h2>
@@ -317,9 +321,69 @@
     <div class="rv" style="--d:100ms">
       <div class="browser" aria-hidden="true">
         <div class="bar"><i></i><i></i><i></i></div>
-        <div class="scr"><img src="img/shoreline-800.webp" alt="" loading="lazy" width="800" height="600"><div class="mock"><b>Your business, up north.</b><i>Call now</i></div></div>
+        <div class="scr" id="webScr">
+          <div class="slide is-on" data-accent="gold">
+            <img src="img/lakefront-800.webp" srcset="img/lakefront-800.webp 800w, img/lakefront-1800.webp 1800w" sizes="(min-width:900px) 42vw, 100vw" width="800" height="600" alt="" decoding="async">
+            <div class="mock"><b>Your lake getaway starts here.</b><i>Book a cabin</i></div>
+          </div>
+          <div class="slide" data-accent="lake">
+            <img src="img/shoreline-800.webp" srcset="img/shoreline-800.webp 800w, img/shoreline-1800.webp 1800w" sizes="(min-width:900px) 42vw, 100vw" width="800" height="600" alt="" loading="lazy" decoding="async">
+            <div class="mock"><b>Gear up for the water.</b><i>Rent a boat</i></div>
+          </div>
+          <div class="slide" data-accent="copper">
+            <img src="img/hero-1000.webp" srcset="img/hero-1000.webp 1000w, img/hero-2400.webp 2400w" sizes="(min-width:900px) 42vw, 100vw" width="1000" height="750" alt="" loading="lazy" decoding="async">
+            <div class="mock"><b>Supper club classics, up north.</b><i>See the menu</i></div>
+          </div>
+          <div class="slide" data-accent="cedar">
+            <img src="img/acreage-800.webp" srcset="img/acreage-800.webp 800w, img/acreage-1800.webp 1800w" sizes="(min-width:900px) 42vw, 100vw" width="800" height="600" alt="" loading="lazy" decoding="async">
+            <div class="mock"><b>Built right, built to last.</b><i>Get an estimate</i></div>
+          </div>
+          <div class="slide" data-accent="sand">
+            <img src="img/neighborhood-800.webp" srcset="img/neighborhood-800.webp 800w, img/neighborhood-1800.webp 1800w" sizes="(min-width:900px) 42vw, 100vw" width="800" height="600" alt="" loading="lazy" decoding="async">
+            <div class="mock"><b>Find your place up north.</b><i>View listings</i></div>
+          </div>
+          <div class="slide" data-accent="pine">
+            <img src="img/panorama-800.webp" srcset="img/panorama-800.webp 800w, img/panorama-1800.webp 1800w" sizes="(min-width:900px) 42vw, 100vw" width="800" height="400" alt="" loading="lazy" decoding="async">
+            <div class="mock"><b>Pitch your tent by the pines.</b><i>Reserve a site</i></div>
+          </div>
+          <div class="web-dots" id="webDots">
+            <button type="button" class="on"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+            <button type="button"></button>
+          </div>
+        </div>
       </div>
       <p class="mock-note">Illustration of a typical page layout, not a client site.</p>
+    </div>
+    </div>
+    <div class="web-how rv">
+      <span class="kicker">How a website comes together</span>
+      <ol class="timeline" aria-label="How a website comes together">
+        <li class="tl-step">
+          <div class="tl-icon" aria-hidden="true"><svg><use href="#i-chat"/></svg></div>
+          <div class="tl-body">
+            <h3>Quick call</h3>
+            <p>Tell me about your business. I'll gather your logo, photos, hours and what you want the site to do.</p>
+          </div>
+        </li>
+        <li class="tl-step">
+          <div class="tl-icon" aria-hidden="true"><svg><use href="#i-layout"/></svg></div>
+          <div class="tl-body">
+            <h3>First draft</h3>
+            <p>You get a working draft within a few days, and we make one round of changes together.</p>
+          </div>
+        </li>
+        <li class="tl-step">
+          <div class="tl-icon" aria-hidden="true"><svg><use href="#i-rocket"/></svg></div>
+          <div class="tl-body">
+            <h3>Launch</h3>
+            <p>Your site goes live on your own domain, looking sharp on phones, with clear call and book buttons.</p>
+          </div>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
