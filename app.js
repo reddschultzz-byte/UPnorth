@@ -80,6 +80,29 @@
     if(Math.abs(dx)>50) show(idx+(dx<0?1:-1));
   },{passive:true});
 
+  // websites mockup rotator
+  var webSlides=$$('.browser .slide'), webDots=$$('#webDots button');
+  if(webSlides.length){
+    var webI=0, webTimer=null, webReduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function webShow(n){
+      webI=(n+webSlides.length)%webSlides.length;
+      webSlides.forEach(function(s,k){s.classList.toggle('is-on',k===webI)});
+      webDots.forEach(function(d,k){d.classList.toggle('on',k===webI)});
+      var nxt=webSlides[(webI+1)%webSlides.length].querySelector('img');
+      if(nxt && !nxt.complete){var pre=new Image(); pre.src=nxt.currentSrc||nxt.src}
+    }
+    function webStop(){if(webTimer){clearInterval(webTimer);webTimer=null}}
+    function webStart(){
+      webStop();
+      if(webReduced || document.hidden) return;
+      webTimer=setInterval(function(){webShow(webI+1)},5000);
+    }
+    webDots.forEach(function(d,k){d.addEventListener('click',function(){webShow(k);webStart()})});
+    document.addEventListener('visibilitychange',function(){if(document.hidden)webStop();else webStart()});
+    webShow(0);
+    webStart();
+  }
+
   // 360 viewer (Pannellum, bundled locally, loaded on demand)
   var wrap=$('#panoWrap'), go=$('#panoGo'), started=false;
   function loadScript(src,cb){var s=document.createElement('script');s.src=src;s.onload=cb;s.onerror=function(){wrap.classList.remove('loading')};document.head.appendChild(s)}
