@@ -101,6 +101,11 @@ section{position:relative}
 .light .sec-head p{color:var(--muted-d)}
 
 /* Services */
+#services{overflow:hidden}
+#services .wrap{position:relative;z-index:1}
+.svc-star{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.svc-star svg{position:absolute;top:50%;left:30%;height:200%;width:auto;aspect-ratio:1;transform:translate(-50%,-50%);opacity:.2}
+@media(max-width:759px){.svc-star svg{height:auto;width:420%;left:40%;top:22%;opacity:.2}}
 .cards{display:grid;gap:18px;grid-template-columns:1fr;padding:14px 8px 18px;margin:-14px -8px -6px}
 @media(min-width:680px){.cards{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.cards{grid-template-columns:repeat(3,1fr);gap:22px}}
