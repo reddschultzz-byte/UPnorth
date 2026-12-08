@@ -179,6 +179,11 @@ section{position:relative}
   .shot.wide{grid-column:span 12;height:260px;aspect-ratio:auto}
 }
 .note{margin-top:22px;color:var(--muted);font-size:14px}
+/* New gallery photos: two half-width rows, then one full-width 4:3 feature */
+@media(min-width:800px){
+  .shot.half{grid-column:span 6}
+  .shot.full{grid-column:span 12;height:auto;aspect-ratio:4/3}
+}
 
 /* 360 */
 .pano-wrap{position:relative;border-radius:22px;overflow:hidden;background:#06101f;aspect-ratio:4/5;border:1px solid var(--line);box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
