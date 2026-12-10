@@ -107,6 +107,24 @@
   var wrap=$('#panoWrap'), go=$('#panoGo'), started=false;
   function loadScript(src,cb){var s=document.createElement('script');s.src=src;s.onload=cb;s.onerror=function(){wrap.classList.remove('loading')};document.head.appendChild(s)}
   function loadCss(href){var l=document.createElement('link');l.rel='stylesheet';l.href=href;document.head.appendChild(l)}
+  var tabs=$$('#panoTabs .pano-tab'), poster=$('img.poster',wrap), viewer=null, cur=0;
+  function scene(i){return tabs[i]?tabs[i].dataset:{pano:'img/pano-4096.jpg'}}
+  function pick(i){
+    if(i===cur)return; cur=i;
+    tabs.forEach(function(t,k){t.classList.toggle('on',k===i);t.setAttribute('aria-pressed',k===i?'true':'false')});
+    var d=scene(i);
+    poster.removeAttribute('srcset'); poster.src=d.poster; poster.alt=d.alt;
+    poster.width=+d.pw; poster.height=+d.ph;
+    if(viewer){try{viewer.loadScene('s'+i,-12,0,100)}catch(e){}}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){pick(i)});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+        e.preventDefault(); var n=(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length; pick(n); tabs[n].focus();
+      }
+    });
+  });
   go.addEventListener('click',function(){
     if(started)return; started=true;
     go.querySelector('strong').textContent='Loading…';
@@ -114,11 +132,12 @@
     loadScript('vendor/pannellum.min.js',function(){
       var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       try{
-        var v=pannellum.viewer('pano',{type:'equirectangular',panorama:'img/pano-4096.jpg',autoLoad:true,
+        var scenes={}; (tabs.length?tabs:[null]).forEach(function(t,i){scenes['s'+i]={type:'equirectangular',panorama:scene(i).pano}});
+        var v=viewer=pannellum.viewer('pano',{default:{firstScene:'s'+cur,autoLoad:true,
           autoRotate:reduced?0:-2,autoRotateInactivityDelay:4000,showControls:true,mouseZoom:false,
-          hfov:100,minHfov:60,maxHfov:120,pitch:-12,compass:false});
+          hfov:100,minHfov:60,maxHfov:120,pitch:-12,compass:false},scenes:scenes});
         v.on('load',function(){wrap.classList.add('live')});
-        v.on('error',function(){started=false;go.querySelector('strong').textContent='Explore in 360°'});
+        v.on('error',function(){if(wrap.classList.contains('live'))return;viewer=null;started=false;go.querySelector('strong').textContent='Explore in 360°'});
       }catch(e){started=false;go.querySelector('strong').textContent='Explore in 360°'}
     });
   });
