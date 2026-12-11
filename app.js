@@ -109,6 +109,14 @@
   function loadCss(href){var l=document.createElement('link');l.rel='stylesheet';l.href=href;document.head.appendChild(l)}
   var tabs=$$('#panoTabs .pano-tab'), poster=$('img.poster',wrap), viewer=null, cur=0, shown=null;
   function scene(i){return tabs[i]?tabs[i].dataset:{pano:'img/pano-4096.jpg'}}
+  // Per-scene viewer options. "Dusk horizon" is a partial panorama: a full 360° sweep but only a
+  // band of about 78° vertically, so it is clamped so the view never runs past the image edges.
+  var sceneOpts=[
+    {},
+    {},
+    {haov:360,vaov:77.8,vOffset:0,pitch:14,minPitch:-38.9,maxPitch:38.9,minHfov:40,maxHfov:90,hfov:80,avoidShowingBackground:true}
+  ];
+  function copyOpts(i){var o={},s=sceneOpts[i]||{};for(var k in s)if(s.hasOwnProperty(k))o[k]=s[k];return o}
 
   // Show scene i in the running viewer. Pannellum ignores loadScene() while a scene is
   // still loading, so if the viewer is busy we remember the choice and apply it on 'load'.
@@ -117,8 +125,8 @@
     var loaded=true;
     try{loaded=!viewer.isLoaded||viewer.isLoaded()}catch(e){}
     if(!loaded)return;
-    var want=cur;
-    try{viewer.loadScene('s'+want,-12,0,100);shown=want}catch(e){}
+    var want=cur, o=sceneOpts[want]||{};
+    try{viewer.loadScene('s'+want,o.pitch!==undefined?o.pitch:-12,0,o.hfov!==undefined?o.hfov:100);shown=want}catch(e){}
   }
   function select(i){
     if(i<0||i>=tabs.length)return;
@@ -127,6 +135,7 @@
     var d=scene(i);
     poster.removeAttribute('srcset'); poster.src=d.poster; poster.alt=d.alt;
     poster.width=+d.pw; poster.height=+d.ph;
+    poster.style.objectPosition=d.pos||'';
     applyScene();
   }
   tabs.forEach(function(t,i){
@@ -144,7 +153,7 @@
     loadScript('vendor/pannellum.min.js',function(){
       var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       try{
-        var scenes={}; (tabs.length?tabs:[null]).forEach(function(t,i){scenes['s'+i]={type:'equirectangular',panorama:scene(i).pano}});
+        var scenes={}; (tabs.length?tabs:[null]).forEach(function(t,i){scenes['s'+i]=copyOpts(i);scenes['s'+i].type='equirectangular';scenes['s'+i].panorama=scene(i).pano});
         var v=viewer=pannellum.viewer('pano',{default:{firstScene:'s'+cur,autoLoad:true,
           autoRotate:reduced?0:-2,autoRotateInactivityDelay:4000,showControls:true,mouseZoom:false,
           hfov:100,minHfov:60,maxHfov:120,pitch:-12,compass:false},scenes:scenes});
