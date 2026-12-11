@@ -26,7 +26,7 @@
 <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/hero-1000.webp" imagesrcset="img/hero-1000.webp 1000w, img/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="styles.css?v=13">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
@@ -296,6 +296,14 @@
         <img src="img/copperroof-800.webp" width="800" height="600" loading="lazy" decoding="async" alt="Top-down aerial view of a house with a copper-colored metal roof, surrounded by trees, a clear view for roof inspection and real estate">
         <span class="cap">Top-down view of a copper roof</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
       </button>
+      <button class="shot rv" type="button" data-full="img/duskstreet-1500.webp" data-cap="Dusk glow over the streetlights" aria-label="Open photo: Dusk glow over the streetlights">
+        <img src="img/duskstreet-800.webp" width="800" height="600" loading="lazy" decoding="async" alt="Dusk sky fading from deep blue to orange over a dark treeline, with street lights along a road below">
+        <span class="cap">Dusk glow over the streetlights</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+      </button>
+      <button class="shot rv" type="button" data-full="img/duskclouds-1500.webp" data-cap="Sunset afterglow over the treeline" aria-label="Open photo: Sunset afterglow over the treeline">
+        <img src="img/duskclouds-800.webp" width="800" height="600" loading="lazy" decoding="async" alt="Dusk sky with thin clouds near the horizon and a few lit buildings below">
+        <span class="cap">Sunset afterglow over the treeline</span><span class="zoom"><svg><use href="#i-zoom"/></svg></span>
+      </button>
     </div>
     <p class="note">Shot on a DJI Mini. New listing work gets added here after every shoot.</p>
   </div>
@@ -312,8 +320,11 @@
       <button class="pano-tab on" type="button" aria-pressed="true" data-pano="img/pano-4096.jpg" data-poster="img/panorama-1800.webp" data-pw="1800" data-ph="900" data-alt="Flattened 360 degree aerial panorama of lake country with many lakes, forest and a golf course under blue sky">
         <img src="img/panorama-800.webp" width="64" height="32" loading="lazy" decoding="async" alt=""><span>Lake country</span>
       </button>
-      <button class="pano-tab" type="button" aria-pressed="false" data-pano="img/pano-town-1500.jpg" data-poster="img/townpano-1500.webp" data-pw="1500" data-ph="750" data-alt="Flattened 360 degree aerial panorama over a small town with a main street, many lakes and forest under blue sky">
-        <img src="img/townpano-800.webp" width="64" height="32" loading="lazy" decoding="async" alt=""><span>Town &amp; lakes</span>
+      <button class="pano-tab" type="button" aria-pressed="false" data-pano="img/pano-dusk-1500.jpg" data-poster="img/dusk360-1500.webp" data-pw="1500" data-ph="750" data-alt="Flattened 360 degree aerial panorama of a town at dusk, with street lights and buildings under a deep blue and orange sky">
+        <img src="img/dusk360-800.webp" width="64" height="32" loading="lazy" decoding="async" alt=""><span>Town at dusk</span>
+      </button>
+      <button class="pano-tab" type="button" aria-pressed="false" data-pano="img/pano-duskhorizon-1500.jpg" data-poster="img/duskhorizon-1500.webp" data-pw="1500" data-ph="324" data-pos="45% 40%" data-alt="Wide 360 degree dusk panorama with an orange glow on the horizon and town lights below">
+        <img src="img/duskhorizon-800.webp" width="64" height="32" loading="lazy" decoding="async" alt="" style="object-position:45% 40%"><span>Dusk horizon</span>
       </button>
     </div>
     <div class="pano-wrap rv" id="panoWrap">
@@ -576,6 +587,6 @@
   <div class="lb-bar"><span id="lbcap"></span><span class="lb-count" id="lbcount"></span></div>
 </div>
 
-<script src="app.js?v=12" defer></script>
+<script src="app.js?v=13" defer></script>
 </body>
 </html>
